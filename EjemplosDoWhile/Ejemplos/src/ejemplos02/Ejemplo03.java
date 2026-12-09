@@ -26,6 +26,7 @@ public class Ejemplo03 {
         do {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
+            cadenaFinal = String.format("%s%.2f\n", cadenaFinal, nota);
             
             sumaNotas = sumaNotas + nota;
             
