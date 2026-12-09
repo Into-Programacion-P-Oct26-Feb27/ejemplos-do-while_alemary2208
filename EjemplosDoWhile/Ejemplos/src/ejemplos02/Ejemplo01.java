@@ -29,9 +29,9 @@ public class Ejemplo01 {
         String informe = "";
         do {
             //informe = String.format("%s%d\n", informe, contador);
-            informe = String.format ("%s\n", informe);
+            informe = String.format("%s\n", informe);
             suma = suma + contador;
-            
+
             contador = contador + 1;
         } while (contador <= 10);
         System.out.printf("%d\n", suma);
@@ -41,7 +41,10 @@ public class Ejemplo01 {
 
 }
 /*
-1) Informe: 
+1) Informe: Toma lo que ya estaba guardado en informe informe contendrá la lista completa de todos los números del 1 al 10, uno debajo del otro.
 
-2)
+
+2)Toma lo que ya estaba guardado en informe sin incluir el número contador.Empieza vacío (""), en cada vuelta del 
+ciclo solo va acumulando líneas en blanco y no guarda los números del 1 al 10.
+
 */
